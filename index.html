@@ -31,6 +31,9 @@
         width: 100%;
     }
 
+    video[data-src] { aspect-ratio: 16 / 9; }
+    video.video-styled { aspect-ratio: 9 / 16; }
+
     .video-styled {
         width: 16rem;
         border: 1px solid white;
@@ -167,60 +170,51 @@
 
         <div class="row">
             <div class="col-md-4 d-flex justify-content-center mb-5">
-                <video class="video-styled" style="width: 16rem;" autoplay muted loop controls>
-                    <source src="vids/p2.mp4" type="video/mp4">
+                <video class="video-styled" style="width: 16rem;" muted loop controls playsinline preload="none" data-src="vids/p2.mp4">
                 </video>
             </div>
 
             <div class="col-md-4 d-flex justify-content-center mb-5">
-                <video class="video-styled" style="width: 16rem;" autoplay muted loop controls>
-                    <source src="vids/p3.mp4" type="video/mp4">
+                <video class="video-styled" style="width: 16rem;" muted loop controls playsinline preload="none" data-src="vids/p3.mp4">
                 </video>
             </div>
 
             <div class="col-md-4 d-flex justify-content-center mb-5">
-                <video class="video-styled" style="width: 16rem;" autoplay muted loop controls>
-                    <source src="vids/fitness ad2.mp4" type="video/mp4">
+                <video class="video-styled" style="width: 16rem;" muted loop controls playsinline preload="none" data-src="vids/fitness ad2.mp4">
                 </video>
             </div>
         </div>
 
         <div class="row">
             <div class="col-md-4 d-flex justify-content-center mb-5">
-                <video class="video-styled" style="width: 16rem;" autoplay muted loop controls>
-                    <source src="vids/p1.mp4" type="video/mp4">
+                <video class="video-styled" style="width: 16rem;" muted loop controls playsinline preload="none" data-src="vids/p1.mp4">
                 </video>
             </div>
 
             <div class="col-md-4 d-flex justify-content-center mb-5">
-                <video class="video-styled" style="width: 16rem;" autoplay muted loop controls>
-                    <source src="vids/JACK ZHANG SAMPLE EDIT.mp4" type="video/mp4">
+                <video class="video-styled" style="width: 16rem;" muted loop controls playsinline preload="none" data-src="vids/JACK ZHANG SAMPLE EDIT.mp4">
                 </video>
             </div>
 
             <div class="col-md-4 d-flex justify-content-center mb-5">
-                <video class="video-styled" style="width: 16rem;" autoplay muted loop controls>
-                    <source src="vids/testimonial 1.3 (1).mp4" type="video/mp4">
+                <video class="video-styled" style="width: 16rem;" muted loop controls playsinline preload="none" data-src="vids/testimonial 1.3 (1).mp4">
                 </video>
             </div>
         </div>
 
         <div class="row">
             <div class="col-md-4 d-flex justify-content-center mb-5">
-                <video class="video-styled" style="width: 16rem;" autoplay muted loop controls>
-                    <source src="vids/more marketing.mp4" type="video/mp4">
+                <video class="video-styled" style="width: 16rem;" muted loop controls playsinline preload="none" data-src="vids/more marketing.mp4">
                 </video>
             </div>
 
             <div class="col-md-4 d-flex justify-content-center mb-5">
-                <video class="video-styled" style="width: 16rem;" autoplay muted loop controls>
-                    <source src="vids/p4.mp4" type="video/mp4">
+                <video class="video-styled" style="width: 16rem;" muted loop controls playsinline preload="none" data-src="vids/p4.mp4">
                 </video>
             </div>
 
             <div class="col-md-4 d-flex justify-content-center mb-5">
-                <video class="video-styled" style="width: 16rem;" autoplay muted loop controls>
-                    <source src="vids/p7.mp4" type="video/mp4">
+                <video class="video-styled" style="width: 16rem;" muted loop controls playsinline preload="none" data-src="vids/p7.mp4">
                 </video>
             </div>
         </div>
@@ -231,24 +225,18 @@
 
         <div class="row mb-5 mx-auto align-items-center">
             <div class="col-md-6 col-12 d-flex justify-content-center mb-3">
-                <video style="width: 100%; max-width: 38rem; border: 1px solid white; border-radius: 12px;" autoplay
-                    muted loop controls>
-                    <source src="vids/l1.1.mp4" type="video/mp4">
+                <video style="width: 100%; max-width: 38rem; border: 1px solid white; border-radius: 12px;" muted loop controls playsinline preload="none" data-src="vids/l1.1.mp4">
                 </video>
             </div>
 
             <div class="col-md-6 col-12 d-flex justify-content-center mb-3">
-                <video style="width: 100%; max-width: 38rem; border: 1px solid white; border-radius: 12px;" autoplay
-                    muted loop controls>
-                    <source src="vids/l2.2.mp4" type="video/mp4">
+                <video style="width: 100%; max-width: 38rem; border: 1px solid white; border-radius: 12px;" muted loop controls playsinline preload="none" data-src="vids/l2.2.mp4">
                 </video>
 
             </div>
 
             <div class="col-md-12 col-12 d-flex justify-content-center mb-3">
-                <video style="width: 100%; max-width: 38rem; border: 1px solid white; border-radius: 12px;" autoplay
-                    muted loop controls>
-                    <source src="vids/bill gates.mp4" type="video/mp4">
+                <video style="width: 100%; max-width: 38rem; border: 1px solid white; border-radius: 12px;" muted loop controls playsinline preload="none" data-src="vids/bill gates.mp4">
                 </video>
 
             </div>
@@ -288,6 +276,29 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
         crossorigin="anonymous"></script>
+    <script>
+        const videos = document.querySelectorAll('video[data-src]');
+        function attachSource(video) {
+            if (!video.hasAttribute('src')) video.src = video.dataset.src;
+        }
+
+        if ('IntersectionObserver' in window) {
+            const observer = new IntersectionObserver(entries => {
+                for (const entry of entries) {
+                    const video = entry.target;
+                    if (entry.isIntersecting) {
+                        attachSource(video);
+                        video.play().catch(() => {}); // Native controls allow manual playback.
+                    } else {
+                        video.pause();
+                    }
+                }
+            });
+            videos.forEach(video => observer.observe(video));
+        } else {
+            videos.forEach(attachSource);
+        }
+    </script>
 </body>
 
 </html>
